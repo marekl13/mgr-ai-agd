@@ -1,0 +1,113 @@
+.chatFab {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 9999;
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(30, 30, 30, 0.95);
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.chatPanel {
+  position: fixed;
+  right: 24px;
+  bottom: 88px;
+  z-index: 9999;
+  width: 340px;
+  height: 460px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: rgba(18, 18, 18, 0.98);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+}
+
+.chatPanel__head {
+  padding: 12px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.chatPanel__title {
+  color: #fff;
+  font-weight: 700;
+}
+
+.chatPanel__subtitle {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.chatPanel__close {
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.75);
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.chatPanel__body {
+  padding: 12px;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.msg {
+  max-width: 85%;
+  padding: 10px 10px;
+  border-radius: 12px;
+  line-height: 1.25;
+  font-size: 14px;
+}
+
+.msg--bot {
+  background: rgba(255, 255, 255, 0.07);
+  color: #fff;
+  align-self: flex-start;
+}
+
+.msg--user {
+  background: rgba(0, 170, 255, 0.22);
+  color: #fff;
+  align-self: flex-end;
+}
+
+.chatPanel__inputRow {
+  padding: 10px;
+  display: flex;
+  gap: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.chatPanel__input {
+  flex: 1;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  padding: 0 10px;
+}
+
+.chatPanel__send {
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.10);
+  color: #fff;
+  cursor: pointer;
+}
